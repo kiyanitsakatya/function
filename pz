@@ -1,0 +1,18 @@
+x1 = 0
+x2 = 6
+dx = 1
+a = 1
+b = 2
+c = 3
+x = x1
+
+print('x', 'F(x)', sep='  ')
+while x <= x2:
+    if x<2:
+        F = a*x+b-c
+    elif 2<=x<=4:
+        F = (x-a)*(x-b)
+    elif x>4:
+        F= c*(x-a)
+    print(x, F, sep='  ')
+    x = dx +x
